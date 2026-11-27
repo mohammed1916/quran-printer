@@ -41,6 +41,30 @@
             background: white;
         }
 
+        .embed-help {
+            width: min(calc(100% - 32px), 210mm);
+            margin: 16px auto;
+            padding: 16px;
+            background: white;
+        }
+
+        .embed-help h1 {
+            margin: 0 0 8px;
+            font-size: 1.25rem;
+        }
+
+        .embed-help p {
+            margin: 8px 0;
+        }
+
+        .embed-help img {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin-top: 12px;
+            border: 1px solid #ddd;
+        }
+
         .embed-form label {
             display: block;
             margin-bottom: 6px;
@@ -116,6 +140,7 @@
             }
 
             .print-button,
+            .embed-help,
             .embed-form,
             .remove-embed {
                 display: none;
@@ -138,6 +163,19 @@
 
 <body>
     <button class="print-button" id="print-button" type="button">Print all embeds</button>
+    <section class="embed-help" aria-labelledby="embed-help-title">
+        <h1 id="embed-help-title">How to create a Quran.com embed</h1>
+        <p>
+            <a href="https://quran.com/embed?verses=31%3A1" target="_blank" rel="noopener noreferrer">
+                Open the Quran.com Ayah Embed Builder
+            </a>
+            to choose a surah and verse range, customize the display, and copy the embed snippet.
+        </p>
+        <p>Paste the copied iframe snippet into the box below. For ranges over 11 verses, create and add multiple embeds.</p>
+        <a href="https://quran.com/embed?verses=31%3A1" target="_blank" rel="noopener noreferrer">
+            <img src="assets/quran-embed-builder.png" alt="Quran.com Ayah Embed Builder showing surah and ayah selection, customization options, and a live preview">
+        </a>
+    </section>
     <form class="embed-form" id="embed-form">
         <label for="embed-input">Add Quran embed code or URL</label>
         <textarea id="embed-input" placeholder="Paste an iframe snippet or Quran embed URL here"></textarea>

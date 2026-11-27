@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quran 31:1–11 — Printable page</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 12mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f2f2f2;
+      color: #222;
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+
+    .print-button {
+      display: block;
+      margin: 16px auto;
+      padding: 10px 18px;
+      border: 0;
+      border-radius: 4px;
+      background: #176b48;
+      color: white;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    main {
+      width: min(100%, 210mm);
+      min-height: 273mm;
+      margin: 0 auto;
+      padding: 8mm;
+      background: white;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 255mm;
+      border: 0;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .print-button {
+        display: none;
+      }
+
+      main {
+        width: 100%;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="print-button" type="button" onclick="window.print()">Print this page</button>
+  <main>
+    <iframe
+      src="https://quran.com/embed/v1?verses=31%3A1-11&amp;translations=131&amp;theme=light&amp;mushaf=kfgqpc_v2&amp;wbw=true&amp;wbwTransliteration=true"
+      title="Quran, Surah Luqman, verses 1 to 11, with translation and word-by-word transliteration"
+      data-quran-embed="true"
+      allow="clipboard-write">
+    </iframe>
+  </main>
+  <script defer src="https://quran.com/widget/embed-widget.v1.js"></script>
+</body>
+</html>
